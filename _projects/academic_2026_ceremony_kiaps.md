@@ -1,3 +1,4 @@
+---
 layout: page
 title: KIAPS Inauguration Ceremony (Sep. 2026) 
 description: 
@@ -6,6 +7,7 @@ redirect:
 importance: 983
 category: Activities
 ---
+
 On September 29, 2026, the inauguration ceremony of the Korea Institute for Atmospheric Prediction and Earth System Modeling (KIAPS) was held at the Korea Meteorological Administration (KMA) in Seoul, South Korea.
 
 As a Senior Researcher at KIAPS, I had the honor of participating in the official launch ceremony alongside distinguished guests from the National Assembly, KMA, and the Korean Meteorological Society.
@@ -18,7 +20,7 @@ The inauguration marks a new chapter in advancing numerical weather prediction a
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/proj/academic/ceremony_kiaps_2026.jpg" title="KIAPS Inauguration Ceremony" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/proj/academic/ceremony_kiaps_2026.png" title="KIAPS Inauguration Ceremony" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
