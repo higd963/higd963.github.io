@@ -1,9 +1,9 @@
 ---
 layout: page
-title: WISET Research Project (May 2021) 
+title: WISET Research Project (May 2021)
 description: WISET 여대학원생 공학연구팀제 지원사업 선정 (우수과제수상)
 img: assets/img/proj/academic/2021_wiset_1.png
-redirect: 
+redirect:
 importance: 997
 category: Academic
 ---
@@ -35,7 +35,6 @@ Development of GNN-Based Citation Context Extraction and Analysis System for Int
 <div class="caption">
     전산컴퓨터 분과 우수 연구과제로 선정되어 수상 (Best Research Project Award)
 </div>
-
 
 Hyeon-Ju Jeon, Gyu-Sik Choi, Se-Young Cho, Hanbin Lee, Hee Yeon Ko, Jason J Jung, O-Joun Lee, Myeong-Yeon Yi (2021). Learning Contextual Representations of Citations via Graph Transformer. in Proceedings of the 2nd International Conference on Human-centered Artificial Intelligence (Computing4Human 2021), Da Nang, Vietnam; December 2021.[link](https://ceur-ws.org/Vol-3026/paper16.pdf)
 

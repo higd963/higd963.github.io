@@ -1,9 +1,9 @@
 ---
 layout: page
-title: IEEE IUS at Montreal (Sep. 2023) 
-description: 
+title: IEEE IUS at Montreal (Sep. 2023)
+description:
 img: assets/img/proj/academic/2023_IUS_1.webp
-redirect: 
+redirect:
 importance: 991
 category: Academic
 ---

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: CIKM Conference at Beijing (Nov. 2019) 
-description: 
+title: CIKM Conference at Beijing (Nov. 2019)
+description:
 img: assets/img/proj/academic/2019_cikm_1.JPG
-redirect: 
+redirect:
 importance: 1000
 category: Academic
 ---
@@ -30,5 +30,3 @@ Hyeon-Ju Jeon, O-Joun Lee, Jason J. Jung (2019). Is Performance of Scholars Corr
 <div class="caption">
     
 </div>
-
-

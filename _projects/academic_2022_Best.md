@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Best Researcher Award @KIAPS (Dec. 2022) 
+title: Best Researcher Award @KIAPS (Dec. 2022)
 description: KIAPS 최우수직원상 수상
 img: assets/img/proj/academic/2022_best_1.jpg
-redirect: 
+redirect:
 importance: 996
 category: Academic
 ---
@@ -11,8 +11,6 @@ category: Academic
 Best Researcher Award, Korea Institute of Atmospheric Prediction Systems (KIAPS) (2022)
 
 KIAPS 최우수직원상 수상
-
-
 
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">

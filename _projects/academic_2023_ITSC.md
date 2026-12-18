@@ -1,9 +1,9 @@
 ---
 layout: page
-title: ITSC Conference at Tromso (Mar. 2023) 
-description: 
+title: ITSC Conference at Tromso (Mar. 2023)
+description:
 img: assets/img/proj/academic/2023_itsc_1.jpg
-redirect: 
+redirect:
 importance: 993
 category: Academic
 ---
@@ -24,7 +24,6 @@ Eun-jin Kim, Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon (2023). A Study on Machin
     
 </div>
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.html path="assets/img/proj/academic/2023_itsc_2.png" title="example image" class="img-fluid rounded z-depth-1" %}
@@ -39,7 +38,6 @@ Eun-jin Kim, Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon (2023). A Study on Machin
 <div class="caption">
    
 </div>
-
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

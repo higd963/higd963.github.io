@@ -2,7 +2,7 @@
 layout: page
 title: events
 permalink: /events/
-description: 
+description:
 nav: true
 nav_order: 3
 display_categories: [Academic, Activities]

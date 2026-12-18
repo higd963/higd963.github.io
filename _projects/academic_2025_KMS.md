@@ -1,9 +1,9 @@
 ---
 layout: page
-title: KMS Conference at Changwon (Nov. 2025) 
-description: 
+title: KMS Conference at Changwon (Nov. 2025)
+description:
 img: assets/img/proj/academic/2025_kma_1.JPG
-redirect: 
+redirect:
 importance: 986
 category: Academic
 ---

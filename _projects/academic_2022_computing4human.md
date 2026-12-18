@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Computing4Human Conference at Hanoi (Dec. 2022) 
-description: 
+title: Computing4Human Conference at Hanoi (Dec. 2022)
+description:
 img: assets/img/proj/academic/2022_c4h_3.jpeg
-redirect: 
+redirect:
 importance: 995
 category: Academic
 ---
@@ -30,5 +30,3 @@ Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon (2022). What Meteorological Characteri
 <div class="caption">
     
 </div>
-
-

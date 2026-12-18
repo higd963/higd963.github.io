@@ -1,9 +1,9 @@
 ---
 layout: page
-title: AI Seminar at CUK (Mar. 2026) 
-description: 
-img: 
-redirect: 
+title: AI Seminar at CUK (Mar. 2026)
+description:
+img:
+redirect:
 importance: 985
 category: Activities
 ---

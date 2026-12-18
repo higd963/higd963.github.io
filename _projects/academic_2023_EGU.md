@@ -1,9 +1,9 @@
 ---
 layout: page
-title: EGU Conference at Vienna (Apr. 2023) 
-description: 
+title: EGU Conference at Vienna (Apr. 2023)
+description:
 img: assets/img/proj/academic/2023_egu_2.jpeg
-redirect: 
+redirect:
 importance: 994
 category: Academic
 ---

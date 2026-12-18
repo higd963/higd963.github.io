@@ -1,17 +1,15 @@
 ---
 layout: page
-title: AAAI Conference at Vancouver (Feb. 2024) 
-description: 
+title: AAAI Conference at Vancouver (Feb. 2024)
+description:
 img: assets/img/proj/academic/2024_aaai_1.jpg
-redirect: 
+redirect:
 importance: 990
 category: Academic
 ---
 
 Hyeon-Ju Jeon, Jeon-Ho Kang, In-Hyuk Kwon, O-Joun Lee (2024). Explainable Graph Neural Networks for Observation Impact Analysis in Atmospheric
-State Estimation. in Proceedings of the Workshop on Explainable machine learning for sciences (XAI4Sci 2024), co-located with the 38th Annual AAAI Conference on Artificial Intelligence (AAAI 2024), Vancouver, Canada; February
-2024.
-
+State Estimation. in Proceedings of the Workshop on Explainable machine learning for sciences (XAI4Sci 2024), co-located with the 38th Annual AAAI Conference on Artificial Intelligence (AAAI 2024), Vancouver, Canada; February 2024.
 
 <div class="row">
     <div class="col-sm mt-2 mt-md-0">
@@ -39,5 +37,3 @@ State Estimation. in Proceedings of the Workshop on Explainable machine learning
 <div class="caption">
    
 </div>
-
-

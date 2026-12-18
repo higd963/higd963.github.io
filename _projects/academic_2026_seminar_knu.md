@@ -1,9 +1,9 @@
 ---
 layout: page
-title: AI Seminar at KNU (Apr. 2026) 
-description: 
+title: AI Seminar at KNU (Apr. 2026)
+description:
 img: assets/img/proj/academic/KNU_logo.png
-redirect: 
+redirect:
 importance: 984
 category: Activities
 ---
