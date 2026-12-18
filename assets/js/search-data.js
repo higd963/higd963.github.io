@@ -519,6 +519,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/academic_2025_seminarkiaps/";
+            },},{id: "projects-kiaps-inauguration-ceremony-sep-2026",
+          title: 'KIAPS Inauguration Ceremony (Sep. 2026)',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/academic_2026_ceremony_kiaps/";
             },},{id: "projects-ai-seminar-at-ewha-in-winter-vacation-feb-2026",
           title: 'AI Seminar at EWHA in Winter Vacation (Feb. 2026)',
           description: "",
